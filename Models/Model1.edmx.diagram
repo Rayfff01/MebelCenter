@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="bb9ce7a0b03c4becbe7895bcd0259ab8" Name="Diagram1">
+        <EntityTypeShape EntityType="mebelModel.Adress" Width="1.5" PointX="3" PointY="3.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="mebelModel.City" Width="1.5" PointX="0.75" PointY="4.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="mebelModel.Clients" Width="1.5" PointX="3" PointY="0.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="mebelModel.Items" Width="1.5" PointX="5.25" PointY="18.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="mebelModel.Job_title" Width="1.5" PointX="3" PointY="10.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="mebelModel.Material_and_Item" Width="1.5" PointX="7.5" PointY="19" IsExpanded="true" />
+        <EntityTypeShape EntityType="mebelModel.Materials" Width="1.5" PointX="5.25" PointY="16.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="mebelModel.Orders" Width="1.5" PointX="5.25" PointY="3.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="mebelModel.Orders_and_Items" Width="1.5" PointX="7.5" PointY="4" IsExpanded="true" />
+        <EntityTypeShape EntityType="mebelModel.Parametes" Width="1.5" PointX="3" PointY="17.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="mebelModel.Passport" Width="1.5" PointX="3" PointY="12.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="mebelModel.Status" Width="1.5" PointX="3" PointY="7.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="mebelModel.Street" Width="1.5" PointX="0.75" PointY="1.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="mebelModel.sysdiagrams" Width="1.5" PointX="5.75" PointY="7.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="mebelModel.Users" Width="1.5" PointX="3" PointY="15" IsExpanded="true" />
+        <EntityTypeShape EntityType="mebelModel.Views" Width="1.5" PointX="3" PointY="20.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="mebelModel.Workers" Width="1.5" PointX="5.25" PointY="11.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="mebelModel.Workers_and_Orders" Width="1.5" PointX="7.5" PointY="1" IsExpanded="true" />
+        <AssociationConnector Association="mebelModel.FK_Adress_City" ManuallyRouted="false" />
+        <AssociationConnector Association="mebelModel.FK_Adress_Street" ManuallyRouted="false" />
+        <AssociationConnector Association="mebelModel.FK_Orders_Adress" ManuallyRouted="false" />
+        <AssociationConnector Association="mebelModel.FK_Orders_Clients" ManuallyRouted="false" />
+        <AssociationConnector Association="mebelModel.FK_Items_Parametes" ManuallyRouted="false" />
+        <AssociationConnector Association="mebelModel.FK_Items_Views" ManuallyRouted="false" />
+        <AssociationConnector Association="mebelModel.FK_Material_and_Item_Items" ManuallyRouted="false" />
+        <AssociationConnector Association="mebelModel.FK_Orders_and_Items_Items" ManuallyRouted="false" />
+        <AssociationConnector Association="mebelModel.FK_Workers_Job_title" ManuallyRouted="false" />
+        <AssociationConnector Association="mebelModel.FK_Material_and_Item_Materials" ManuallyRouted="false" />
+        <AssociationConnector Association="mebelModel.FK_Orders_and_Items_Orders" ManuallyRouted="false" />
+        <AssociationConnector Association="mebelModel.FK_Orders_Status" ManuallyRouted="false" />
+        <AssociationConnector Association="mebelModel.FK_Workers_and_Orders_Orders" ManuallyRouted="false" />
+        <AssociationConnector Association="mebelModel.FK_Workers_Passport" ManuallyRouted="false" />
+        <AssociationConnector Association="mebelModel.FK_Workers_Users" ManuallyRouted="false" />
+        <AssociationConnector Association="mebelModel.FK_Workers_and_Orders_Workers" ManuallyRouted="false" />
+      </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>
